@@ -1,10 +1,10 @@
 # SENTRI newsletter archive sync
 
-The newsletter page reads `newsletter-data.json`; the page layout and archive records are separate. New monitor records can be appended through the `newsletter-entry` GitHub repository-dispatch event. The workflow validates the entry, requires HTTPS references, rejects duplicate IDs, and commits only the JSON archive. The page renders record fields as text rather than executable HTML.
+The newsletter page reads `newsletter-data.json`; the page layout and archive records are separate. The daily **SENTRI & AI Monitor** automation has been updated to append new, verified entries to this file through the connected GitHub integration. It must read the latest file first, preserve existing records, avoid duplicate IDs, include source references, and commit only the JSON archive. Research entries include accessible explanations, technical context and a short visual sequence.
 
-## Event contract
+## Optional external monitor integration
 
-Send an authenticated `POST` to `https://api.github.com/repos/Project-SENTRI/project-sentri.github.io/dispatches` with `Accept: application/vnd.github+json`, an authorization token with repository Contents write permission, and this body shape:
+For a future external monitor or other publishing service, this repository also accepts the `newsletter-entry` GitHub repository-dispatch event. Send an authenticated `POST` to `https://api.github.com/repos/Project-SENTRI/project-sentri.github.io/dispatches` with `Accept: application/vnd.github+json`, a token with repository Contents write permission, and this body shape:
 
 ```json
 {
@@ -26,4 +26,4 @@ Send an authenticated `POST` to `https://api.github.com/repos/Project-SENTRI/pro
 }
 ```
 
-The AI Monitor still needs to be configured to send this event after it completes a reviewed monitoring run. No monitor feed/API or connected automation capable of sending this event was available in the current session, so this repository-side receiver is prepared but the sender is not yet connected. Do not place a GitHub token in the public repository or in newsletter content; store it only in the monitor's secret/credential store.
+The receiving workflow validates fields, requires HTTPS references, rejects duplicate IDs, and commits only the JSON archive. Never put a GitHub token in the public repository or in newsletter content; store it only in a trusted secret/credential store.
