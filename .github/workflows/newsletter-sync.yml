@@ -1,0 +1,61 @@
+name: Sync SENTRI newsletter entries
+on:
+  repository_dispatch:
+    types: [newsletter-entry]
+permissions:
+  contents: write
+jobs:
+  append-entry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate and append newsletter entry
+        env:
+          ENTRY_JSON: ${{ toJson(github.event.client_payload.entry) }}
+        run: |
+          python - <<'PY'
+          import json, os, re, sys
+          from datetime import date, datetime, timezone
+          from urllib.parse import urlparse
+          path = 'newsletter-data.json'
+          entry = json.loads(os.environ.get('ENTRY_JSON', 'null'))
+          required = ['id','type','edition','date','title','dek','plain','technical','refs']
+          if not isinstance(entry, dict) or any(not entry.get(k) for k in required):
+              raise SystemExit('Entry is missing required fields.')
+          if entry['type'] not in ('brief','research','archive-note'):
+              raise SystemExit('Unsupported entry type.')
+          date.fromisoformat(entry['date'])
+          for key, limit in [('id',100),('title',180),('dek',400),('plain',4000),('technical',5000)]:
+              if not isinstance(entry[key], str) or len(entry[key]) > limit:
+                  raise SystemExit(f'Invalid or overlong field: {key}')
+          if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]*', entry['id']):
+              raise SystemExit('Entry id must be a safe slug.')
+          if not isinstance(entry['refs'], list) or not entry['refs']:
+              raise SystemExit('At least one reference is required.')
+          for ref in entry['refs']:
+              u = urlparse(ref.get('url',''))
+              if not ref.get('label') or u.scheme != 'https' or not u.netloc:
+                  raise SystemExit('Every reference must have a label and HTTPS URL.')
+          if 'visual' in entry and (not isinstance(entry['visual'], list) or len(entry['visual']) > 5):
+              raise SystemExit('Visual sequence must be a list of at most five steps.')
+          with open(path, encoding='utf-8') as f: data = json.load(f)
+          if any(x.get('id') == entry['id'] for x in data['entries']):
+              print('Duplicate entry id; no update needed.')
+              raise SystemExit(0)
+          data['entries'].append(entry)
+          data['entries'].sort(key=lambda x: (x.get('date',''), x.get('title','')), reverse=True)
+          data['archive_end'] = max(data.get('archive_end',''), entry['date'])
+          data['archive_updated'] = datetime.now(timezone.utc).date().isoformat()
+          data['sync_mode'] = 'repository-dispatch'
+          with open(path,'w',encoding='utf-8') as f: json.dump(data,f,ensure_ascii=False,indent=2); f.write('\n')
+          print('Added:', entry['title'])
+          PY
+      - name: Commit archive update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add newsletter-data.json
+          if git diff --cached --quiet; then echo 'No changes to commit'; exit 0; fi
+          git commit -m 'chore: sync SENTRI newsletter entry'
+          git push
