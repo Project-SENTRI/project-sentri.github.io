@@ -3,7 +3,7 @@
   "archive_updated": "2026-12-12",
   "archive_start": "2026-11-24",
   "archive_end": "2026-12-11",
-  "sync_mode": "repository-dispatch-ready-monitor-integration-pending",
+  "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
       "id": "rbi-raai-2026-12-10",
