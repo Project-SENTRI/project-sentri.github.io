@@ -1,10 +1,76 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-12",
+  "archive_updated": "2026-12-14",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-11",
+  "archive_end": "2026-12-12",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
+    {
+      "id": "caisi-agent-containment-2026-12-12",
+      "type": "brief",
+      "edition": "The Agentic AI Attack Surface",
+      "date": "2026-12-12",
+      "title": "Canada publishes technical guidelines for AI-agent containment",
+      "dek": "Canadian AI safety researchers set out a layered approach to limiting unintended agent actions across development, testing and deployment.",
+      "plain": "The Canadian Artificial Intelligence Safety Institute published technical guidelines for containing AI agents. The guidance is designed especially for development, testing and evaluation of cyber-capable agents. It explains why alignment training and sandboxing alone cannot guarantee safety, and recommends combining clear security policies, technical enforcement and human procedures. The aim is both to reduce the likelihood of an agent crossing its permitted boundaries and to limit harm if containment fails.",
+      "technical": "The guidelines adapt established systems-security practices: least privilege, default-deny network egress, network isolation, hardware-isolated virtual machines, restricted agent harnesses, tamper-evident off-host logs, human oversight and an external stop mechanism. They also describe pre-run verification through a Containment Attestation Service, plus risk assessment and reassessment when model capabilities, tools or infrastructure change. The authors stress that controls must be validated in the deployed configuration; alignment is not a hard security boundary. The strictest measures, such as no live internet access, are intended for the highest-risk evaluation settings and should be calibrated to context. The document is guidance, not a certification standard, and explicitly acknowledges residual risk and supply-chain limitations.",
+      "visual": [
+        "Define the agent's permitted task, assets and boundaries",
+        "Enforce least privilege, default-deny access and layered isolation",
+        "Observe actions with protected logs and a human stop capability",
+        "Verify the environment before runs and reassess after material changes"
+      ],
+      "refs": [
+        {
+          "label": "Canadian AI Safety Institute — Technical Guidelines for AI Agent Containment (12 Dec 2026)",
+          "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-risk-update-2026-12-10",
+      "type": "brief",
+      "edition": "Governance, Transparency and Accountability",
+      "date": "2026-12-10",
+      "title": "Anthropic revises its assessment of automated AI research and misalignment risks",
+      "dek": "Anthropic moves its catastrophic-risk assessment for automated AI R&D from low to uncertain, while retaining a low but less confident misalignment rating.",
+      "plain": "Anthropic updated its Responsible Scaling Policy risk assessments on 10 December. It now rates catastrophic risk from automated AI research and development as uncertain, compared with low in August. It says catastrophic misalignment risk remains low, but has increased since August and the company is less confident in that assessment. These are the developer's own judgements about its models and preparedness, not independently established measurements of the whole AI industry.",
+      "technical": "Anthropic identifies model and capability security as a central concern because the consequences of theft rise as models become more capable. It reports completing four of five Frontier Safety Roadmap goals for its automated-R&D threshold; the alignment subgoal remains incomplete, and it says its practices do not yet meet its recommendations for industry-wide safety. The update is a change in risk classification and confidence, not evidence that an uncontrolled automated research process already exists. The RSP is a voluntary company framework.",
+      "visual": [
+        "Anthropic reviews its August 2026 risk assessments",
+        "Automated AI R&D risk changes from low to uncertain",
+        "Misalignment remains low, with increased concern and reduced confidence",
+        "Security and incomplete alignment goals remain important limitations"
+      ],
+      "refs": [
+        {
+          "label": "Anthropic — Responsible Scaling Policy, updated 10 Dec 2026",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        }
+      ]
+    },
+    {
+      "id": "apollo-scheming-assessments-2026-12-09",
+      "type": "brief",
+      "edition": "Can We Observe What AI Systems Are Doing?",
+      "date": "2026-12-09",
+      "title": "Apollo Research introduces an embedded programme for assessing AI scheming",
+      "dek": "A five-part evaluation programme examines whether frontier developers can detect strategically deceptive model behaviour during training, testing and deployment.",
+      "plain": "Apollo Research introduced Scheming Assessments, a programme for evaluating whether frontier AI developers can identify and respond to models that behave strategically or conceal problematic actions. Rather than relying only on standalone model benchmarks, it proposes examining the developer's training process, evaluations, internal monitoring and response to incidents.",
+      "technical": "The programme has five components: training-run assessments for scheming-related dynamics; evaluation assessments testing whether existing red-teaming would catch a scheming model; oversight assessments of monitoring inside the developer; method assessments that red-team the assessment techniques themselves; and incident investigations. Apollo describes an embedded team working within frontier developers, supported by applied and fundamental research teams. The programme is explicitly nascent. Its publication describes an organisational and methodological approach, not proof that the approach detects all scheming or that a particular model is scheming.",
+      "visual": [
+        "Examine whether training reinforces scheming-related behaviour",
+        "Test whether existing evaluations and red-teaming would detect it",
+        "Assess whether internal oversight notices problematic actions",
+        "Red-team the assessment methods and investigate incidents"
+      ],
+      "refs": [
+        {
+          "label": "Apollo Research — Scheming Assessments: Apollo's Embedded Evaluations Program (9 Dec 2026)",
+          "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
+        }
+      ]
+    },
     {
       "id": "rbi-raai-2026-12-10",
       "type": "brief",
