@@ -1,6 +1,6 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-14",
+  "archive_updated": "2026-12-15",
   "archive_start": "2026-11-24",
   "archive_end": "2026-12-12",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
@@ -816,6 +816,36 @@
         {
           "label": "Anthropic — Red-Teaming Auto Mode (22 Oct 2026)",
           "url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode/"
+        }
+      ]
+    },
+    {
+      "id": "nist-cosis-control-overlays-2026-12-11",
+      "type": "brief",
+      "edition": "Securing AI Systems Across the Lifecycle",
+      "date": "2026-12-11",
+      "title": "NIST opens public comment on tailored security controls for AI systems",
+      "dek": "The first two drafts in NIST’s Control Overlays for SI Systems series map existing cybersecurity and privacy controls to AI-specific risks, with generative and agentic system volumes planned for 2027.",
+      "plain": "NIST published two initial public drafts on 11 December: one explains a method for adapting established security and privacy safeguards to AI systems, and the other applies that method to predictive AI. The series is intended to help organizations connect AI-specific risks with controls they can tailor to their own systems. NIST is inviting public feedback until 12 February 2027. The drafts are proposals for comment, not final standards or mandatory rules.",
+      "technical": "IR 8605 sets out a five-phase control-overlay method: scope definition, notional risk assessment, risk-to-control mapping, control tailoring, and continuous maintenance. IR 8605A applies it to predictive systems, using NIST SP 800-53 as the control baseline and adding AI lifecycle and risk context. NIST identifies risks including training-data poisoning, adversarial inputs, model extraction, prompt injection, indirect prompt injection through retrieval sources, data leakage, and model supply-chain compromise. The series plans later volumes for generative systems, secure AI development, and agentic systems (including single- and multi-agent deployments) in 2027. Important limits: these are initial drafts; organizations must tailor the controls to their context; NIST says overlays are not compliance checklists and do not comprehensively address fairness, explainability, or broader AI safety and validity.",
+      "visual": [
+        "Identify the AI system type, lifecycle, architecture and operating context",
+        "Assess AI-specific security and privacy risks",
+        "Map risks to relevant baseline controls and supplemental guidance",
+        "Tailor and assess controls, then maintain them as the system changes"
+      ],
+      "refs": [
+        {
+          "label": "NIST — IR 8605 series announcement and public comment details (11 Dec 2026)",
+          "url": "https://csrc.nist.gov/news/2026/nist-ir-8605-ipd-series-released-for-comments"
+        },
+        {
+          "label": "NIST — IR 8605 overview and methodology (initial public draft)",
+          "url": "https://doi.org/10.6028/NIST.IR.8605.ipd"
+        },
+        {
+          "label": "NIST — IR 8605A controls for predictive systems (initial public draft)",
+          "url": "https://doi.org/10.6028/NIST.IR.8605A.ipd"
         }
       ]
     }
