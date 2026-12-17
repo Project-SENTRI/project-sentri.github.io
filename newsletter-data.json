@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-15",
+  "archive_updated": "2026-12-17",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-12",
+  "archive_end": "2026-12-16",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -846,6 +846,36 @@
         {
           "label": "NIST — IR 8605A controls for predictive systems (initial public draft)",
           "url": "https://doi.org/10.6028/NIST.IR.8605A.ipd"
+        }
+      ]
+    },
+    {
+      "id": "four-state-frontier-ai-safety-lawsuit-2026-12-16",
+      "type": "brief",
+      "edition": "Governance, Accountability and Frontier AI Oversight",
+      "date": "2026-12-16",
+      "title": "Four US states seek court-ordered independent oversight of frontier AI development",
+      "dek": "A bipartisan coalition has filed a federal lawsuit seeking independent safety monitoring and limits on training or releasing high-risk AI systems until their safety is established. The claims are allegations, not judicial findings.",
+      "plain": "On 16 December 2026, the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit against several major US and Chinese AI developers. The states ask the court to require independent third-party access and monitoring of high-risk AI systems, disclosure of safety incidents, and a pause on developing or releasing systems in the complaint’s high-risk category unless independent monitoring verifies they are reasonably safe. They also seek limits on relying on AI to lead or fully replace humans in developing such systems and protections for safety whistleblowers. This is a significant legal escalation in the debate over who should verify frontier AI safety and what oversight should be enforceable. The complaint contains allegations and interpretations advanced by the plaintiffs; the court has not established them as facts, and no outcome should be inferred from the filing alone.",
+      "technical": "The case, Rhode Island et al. v. OpenAI Foundation et al., No. 1:26-cv-00944 (D.R.I.), was filed on 16 December 2026. The complaint pleads, among other theories, public nuisance, negligence and a claim under the Children’s Online Privacy Protection Act. Its requested injunctive relief includes independent, unconflicted third-party monitoring; access to relevant system and development information; disclosure of safety incidents and near misses; restrictions on training and release of the plaintiffs’ defined “High-Risk AI” absent verification; and limits on AI leading or fully replacing humans in high-risk AI development. These are requests for relief, not rules currently in force. The factual narrative and cited incidents in the complaint are the plaintiffs’ presentation and require independent scrutiny; defendants may contest both factual and legal claims. The immediate significance is procedural and institutional: a federal court is being asked to consider enforceable external oversight of frontier-model development, rather than relying solely on voluntary company evaluations or policy commitments. The litigation’s jurisdictional reach, evidentiary record, legal viability and likely duration remain unresolved.",
+      "visual": [
+        "Four state attorneys general file a federal complaint",
+        "The complaint alleges inadequate safeguards and seeks independent oversight",
+        "Requested court orders include monitoring, incident disclosure and limits on high-risk development",
+        "The court must assess the claims; filing alone changes no general legal requirements"
+      ],
+      "refs": [
+        {
+          "label": "Rhode Island Attorney General — announcement of the bipartisan lawsuit (16 Dec 2026)",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+        },
+        {
+          "label": "Filed complaint — Case 1:26-cv-00944, Document 1 (16 Dec 2026)",
+          "url": "https://riag.ri.gov/media/9586/download"
+        },
+        {
+          "label": "Reuters — Four US states sue AI companies, seeking independent safety oversight (16 Dec 2026)",
+          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
         }
       ]
     }
