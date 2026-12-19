@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-18",
+  "archive_updated": "2026-12-19",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-16",
+  "archive_end": "2026-12-17",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -920,6 +920,32 @@
         {
           "label": "arXiv — Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems (submitted 16 Dec 2026)",
           "url": "https://arxiv.org/abs/2612.26283"
+        }
+      ]
+    },
+    {
+      "id": "eu-panel-ai-rd-automation-rsi-opinion-2026-12-17",
+      "type": "brief",
+      "edition": "AI R&D Automation and Recursive Self-Improvement",
+      "date": "2026-12-17",
+      "title": "EU Scientific Panel assesses risks from AI research automation and recursive self-improvement",
+      "dek": "The EU AI Act Scientific Panel says increasing automation of frontier AI research could weaken human oversight and raise loss-of-control risks, while stressing that the feasibility and timing of recursive self-improvement remain uncertain.",
+      "plain": "AI developers are increasingly using AI systems to help research and build newer AI systems. The European Union’s independent AI Scientific Panel says this trend deserves careful risk management. If AI systems become capable of substantially improving their successors, development could accelerate and human oversight could become harder to maintain. The panel does not say this outcome is certain or that it will happen by a particular date. It recommends international work to limit risky automation and developing ways to slow capability growth if safety cannot be demonstrated.",
+      "technical": "The opinion considers automation of AI research and development (AI R&D) and recursive self-improvement (RSI), where an AI system materially contributes to improving successor systems. The panel reasons that AI R&D automation and RSI could allow systems to influence the design or training of successors, reduce effective human oversight, and plausibly accelerate frontier capability growth. It identifies uncertainty about whether the hardest AI R&D tasks can be automated soon and notes potential bottlenecks; claims that RSI could be achieved in 2027 or 2028 are attributed to some actors, not established forecasts. The panel argues current alignment techniques are not on track to provide reliable assurance. Its recommendations include pursuing a global agreement to limit AI R&D automation and prevent RSI, and developing tools to limit frontier capability growth where needed until safety is demonstrated. This is an expert-panel opinion, not an adopted Commission policy, legal requirement, or finding that RSI is imminent.",
+      "visual": [
+        "AI systems increasingly assist AI research and development",
+        "Greater automation may enable systems to influence successor systems",
+        "Potential consequences: weaker human oversight and faster capability growth",
+        "Risk management: international coordination, safety evidence, and possible capability limits"
+      ],
+      "refs": [
+        {
+          "label": "European Commission — EU AI Scientific Panel opinion, 17 December 2026",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+        },
+        {
+          "label": "European Commission — AI Act Scientific Panel remit and membership",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel"
         }
       ]
     }
