@@ -1000,6 +1000,28 @@
           "url": "https://github.com/cisagov/Sigma"
         }
       ]
+    },
+    {
+      "id": "ai-agent-governance-formal-verification-2026-12-12",
+      "type": "research",
+      "edition": "Research for Everyone",
+      "date": "2026-12-12",
+      "title": "Formal verification offers a way to enforce rules around AI agents",
+      "dek": "A proposed framework moves policy enforcement from model prompts into a formally checked software layer that mediates every tool call.",
+      "plain": "This preprint asks how an organization can make sure an AI agent follows its rules even when the language model makes mistakes or encounters malicious instructions. The authors propose TAP (Trustworthy Agentic Plugin), which checks each proposed tool call against an organization’s rules before the call is executed. Instead of asking the model to remember and obey a policy, the approach places the enforcement in the software harness around the model. In experiments across seven simulated business domains, the authors report that TAP kept all executed calls within the specified procedures on 680 held-out tasks, while also improving the rate of tasks completed compliantly. This is a promising example of putting enforceable boundaries around agent actions rather than relying only on model behaviour.",
+      "technical": "The work formalizes institutional standard operating procedures as Lean 4 contracts. A guard is accompanied by a machine-checked proof that it permits a tool call if and only if the call satisfies the contract; the proved guard is translated into a harness plugin and checked with differential testing. The evaluation uses seven SOPBench domains, 680 held-out tasks, two language models and three trials per task. The authors report 100% constraint satisfaction across the tested runs and higher compliant task-completion rates than prompt-only baselines. The guarantee is conditional: the formal contract must accurately represent the institution’s intended policy, the guard and translation must be correct, and every relevant action must pass through the trusted harness. The paper is a preprint; its results do not establish that every real-world agent environment can be fully captured by such contracts, nor that policy interpretation and contract authoring are solved.",
+      "visual": [
+        "An institution expresses its operating rules as a formal contract",
+        "A verified guard checks each proposed tool call against the contract",
+        "Only permitted calls pass through the agent harness",
+        "Evaluation compares policy compliance and task completion on held-out tasks"
+      ],
+      "refs": [
+        {
+          "label": "arXiv — AI Agent Governance with Formal Verification (12 Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.19882"
+        }
+      ]
     }
   ]
 }
