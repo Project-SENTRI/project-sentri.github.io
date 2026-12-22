@@ -2,7 +2,7 @@
   "site": "Project SENTRI",
   "archive_updated": "2026-12-22",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-21",
+  "archive_end": "2026-12-22",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1116,6 +1116,28 @@
         {
           "label": "Anthropic — Claude’s Constitution v2 source and changelog",
           "url": "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md"
+        }
+      ]
+    },
+    {
+      "id": "us-frontier-ai-regulatory-proposals-2026-12-22",
+      "type": "brief",
+      "edition": "Governance, Transparency and Accountability",
+      "date": "2026-12-22",
+      "title": "US AI firms and lawmakers advance competing proposals for frontier-model oversight",
+      "dek": "New proposals put mandatory pre-release testing, independent evaluation and serious-incident reporting at the centre of the US AI governance debate.",
+      "plain": "A Reuters report published on 22 December describes several proposals from major AI companies and US lawmakers for stronger oversight of the most advanced AI systems. Ideas include independent safety testing before release, government powers to restrict systems judged to pose unacceptable risks, and faster reporting of serious safety or security incidents. The proposals come from different companies and legislators; they are not one agreed framework. Reuters reports that none of the relevant bills has become law. The debate also remains unsettled over whether and how open-weight models should be covered.",
+      "technical": "The proposals address several distinct governance mechanisms: pre-deployment evaluation by independent experts; possible government review or intervention when a system presents unacceptable public risk; incident-reporting duties with proposed deadlines ranging from 72 hours to 15 days in separate legislative proposals; and operational shutdown capabilities. Other proposals concern institutional oversight, including a dedicated federal agency or a standards body. These mechanisms should not be conflated: company policy proposals, individual bills and political endorsements have different legal status. As of the Reuters report dated 22 December 2026, none of the described legislative proposals had become law. The article also identifies an unresolved policy boundary around open-weight systems, with differing views on specialized safeguards.",
+      "visual": [
+        "Developers and lawmakers propose stronger frontier-AI oversight",
+        "Independent pre-release evaluations assess safety and security risks",
+        "Separate proposals address incident reporting and shutdown authority",
+        "Congressional debate continues; the reported proposals are not enacted law"
+      ],
+      "refs": [
+        {
+          "label": "Reuters — AI giants seek to shape US rules ahead of Democratic takeover of Congress (22 Dec 2026)",
+          "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/"
         }
       ]
     }
