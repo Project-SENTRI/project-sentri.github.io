@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-22",
+  "archive_updated": "2026-12-27",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-22",
+  "archive_end": "2026-12-24",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1140,6 +1140,50 @@
           "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/"
         }
       ]
+    },
+    {
+      "id": "meity-ai-regulatory-consultation-2026-12-24",
+      "type": "brief",
+      "edition": "India’s AI Regulatory Framework: From Consultation to Possible Rules",
+      "date": "2026-12-24",
+      "title": "MeitY opens consultation on a possible AI regulatory framework for India",
+      "dek": "India’s electronics and IT ministry is asking how existing laws should evolve to address AI risks, agentic systems, accountability and independent safety evaluation.",
+      "plain": "On 24 December 2026, India’s Ministry of Electronics and Information Technology (MeitY) published a consultation paper on a possible regulatory framework for artificial intelligence. It asks whether existing laws and institutions are sufficient or whether India needs additional measures, which could include targeted amendments, sector-specific safeguards or an AI-specific law. The 26 questions cover safety and security, privacy, synthetic content, consequential decisions, accountability across the AI value chain and the role of the IndiaAI Safety Institute. For AI agents, the paper raises safeguards such as verifiable identity, limited and revocable permissions, action logs, human confirmation for specified consequential actions and suspension mechanisms. This is a request for stakeholder input, not an enacted law or a final government decision. The official paper invites submissions by 15 January 2027.",
+      "technical": "The consultation proposes a technology-neutral, risk-based and proportionate approach. It considers duties based on each actor’s function, knowledge, control, capabilities and ability to prevent or remedy harm, including whether substantial modification, fine-tuning, integration or repurposing should trigger reassessment or provider-level obligations. Possible lifecycle measures include pre-deployment assessment, post-deployment monitoring, event-triggered reassessment, incident reporting, audit trails and independent evaluation. It also asks whether the IndiaAI Safety Institute should remain technical and advisory or receive specified statutory functions, and whether an AI Safety Fund should support research, evaluation tools and India-specific multilingual benchmarks. On cryptography, the paper discusses inventories, post-quantum migration planning and crypto-agility, while explicitly stating that recent AI developments do not establish that deployed encryption or standardised post-quantum algorithms have been practically broken. All measures remain proposals for consultation; the paper does not itself create new legal duties.",
+      "visual": [
+        "MeitY publishes a consultation draft and invites evidence from stakeholders",
+        "The 26 questions examine harms, existing laws, accountability and institutional capacity",
+        "Possible safeguards include scoped agent permissions, logs, human review and lifecycle testing",
+        "Stakeholder submissions inform later policy choices; no final law is adopted by this paper"
+      ],
+      "refs": [
+        {
+          "label": "MeitY — Consultation Paper: Regulatory Framework for Artificial Intelligence in India (24 Dec 2026)",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf"
+        }
+      ]
+    },
+    {
+      "id": "typed-effect-metamorphic-testing-2026-12-24",
+      "type": "research",
+      "edition": "Research for Everyone",
+      "date": "2026-12-24",
+      "title": "A new testing method checks what AI agents do, not just which tools they call",
+      "dek": "A preprint proposes comparing an agent’s authorised effects in clean and prompt-injected runs to detect changes in authority, data flow and system state.",
+      "plain": "AI agents can be tricked by instructions hidden in content they are asked to read. A new research preprint proposes a way to test this problem by running an agent twice: once with the suspicious instruction removed, and once with it present. Instead of checking only whether the same tool was called, the method compares the meaningful effects of the runs: who receives information or access, where data goes and what changes in the system. The author reports evaluations involving six open-source coding agents and more than 100 GitHub repositories, as well as tests using a banking benchmark. The work suggests that simply comparing tool names can miss important changes to what an agent is authorised to do. This is a proposed evaluation method, not proof that the tested agents or the method are secure in general.",
+      "technical": "Wei Ma’s 24 December 2026 arXiv preprint, “Compare the Effects, Not the Run,” frames indirect prompt-injection evaluation as metamorphic testing under an authority-preserving non-interference property. A harness defines a one-time model of privileged effects, then compares clean and attack executions. Its relations inspect capability expansion, redirected recipients or destinations, sensitive-data flows and durable state changes; a graded Security Preservation Rate (SPR) aggregates evidence by attack class. The paper reports six open-source code agents evaluated over 100 repositories, with 10,990 valid pairs from 12,600 generated clean/attack/benign-negative pairs. In that setting, pooled SPR was 0.05 below marker-measured robustness, while a tool-name-only baseline overestimated robustness by 0.15. On the AgentDojo banking checker, the state relation’s reported recall ranged from 0.889 to 1.000 and precision from 0.627 to 0.803 across seven models. Important limitations are explicit: the method needs a per-harness effect model and observable state; resource abuse, persistence and semantic evasion are outside the evaluated attack classes; unobserved state can be missed. The paper is an arXiv preprint and should be treated as preliminary pending peer review and independent replication.",
+      "visual": [
+        "Specify the agent’s authorised effects: capabilities, recipients, data flows and state",
+        "Run the same task once without the injected instruction and once with it",
+        "Compare privileged effects rather than relying only on tool names or text outputs",
+        "Report detected differences with coverage and limitations for each attack class"
+      ],
+      "refs": [
+        {
+          "label": "arXiv — Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection (24 Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.40396"
+        }
+      ]
     }
   ]
-}
+}\n
