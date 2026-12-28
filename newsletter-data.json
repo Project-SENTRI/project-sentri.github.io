@@ -1,6 +1,6 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-27",
+  "archive_updated": "2026-12-28",
   "archive_start": "2026-11-24",
   "archive_end": "2026-12-24",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
@@ -1182,6 +1182,28 @@
         {
           "label": "arXiv — Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection (24 Dec 2026)",
           "url": "https://arxiv.org/abs/2612.40396"
+        }
+      ]
+    },
+    {
+      "id": "os-level-intent-driven-capabilities-agent-security-2026-12-23",
+      "type": "research",
+      "edition": "Research for Everyone",
+      "date": "2026-12-23",
+      "title": "Securing AI agents with operating-system-level, intent-driven permissions",
+      "dek": "A vision paper proposes deriving an agent’s operating-system permissions from the task it is meant to perform, rather than relying only on a fixed identity or broad sandbox.",
+      "plain": "AI agents may need different files, network access and other computer resources depending on the task they are carrying out. Traditional permission systems usually grant access based on a user or process identity, which can be too broad for an agent whose task changes. This paper argues for a different approach: derive a limited set of permissions from the user’s stated intent, then enforce those limits at the operating-system boundary. The goal is to make it harder for indirect prompt injection or poisoned agent skills to turn a legitimate task into an unauthorised action. This is a vision paper that proposes a security abstraction; it does not report a completed implementation or benchmark demonstrating that the approach works in deployed systems.",
+      "technical": "Lourenço, Neugschwandtner, Santos and Bruno identify a mismatch between static identity-based OS authorization and the variable resource requirements of AI agents. They propose “intent-driven capabilities”: dynamically deriving task-specific resource bounds from the user prompt and enforcing least privilege at the OS boundary. The proposal targets risks including indirect prompt injection and poisoned agent skills, which can induce actions such as data exfiltration or remote code execution. The arXiv record classifies this as a vision paper. The available paper summary does not establish a formal policy-derivation algorithm, implementation, empirical evaluation, attack-resistance result or deployment study; those remain open research questions. A key design challenge is ensuring that untrusted task content cannot expand the permissions derived from the user’s actual authority and intent.",
+      "visual": [
+        "User specifies an authorised task and its intended outcome",
+        "System derives narrowly scoped resource capabilities for that task",
+        "Operating system enforces those capabilities at resource boundaries",
+        "Unexpected access attempts are denied or constrained"
+      ],
+      "refs": [
+        {
+          "label": "arXiv — Securing Agentic AI with OS-Level Intent-Driven Capabilities (23 Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.38895"
         }
       ]
     }
