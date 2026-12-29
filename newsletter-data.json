@@ -2,7 +2,7 @@
   "site": "Project SENTRI",
   "archive_updated": "2026-12-29",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-28",
+  "archive_end": "2026-12-29",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1278,6 +1278,27 @@
         {
           "label": "Reuters — Four US states sue American, Chinese AI giants, demand independent safety oversight (16 Dec 2026)",
           "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "meity-consultation-deadline-correction-2026-12-29",
+      "type": "brief",
+      "edition": "India’s AI Regulatory Framework: Consultation Timeline Correction",
+      "date": "2026-12-29",
+      "title": "Correction: MeitY’s AI consultation deadline is 31 January 2027",
+      "dek": "The official Innovate India portal gives 31 January 2027 as the closing date; an earlier SENTRI archive entry incorrectly stated 15 January.",
+      "plain": "Correction to the earlier SENTRI newsletter brief on India’s AI regulatory consultation: the official Innovate India consultation portal lists the submission period as 24 December 2026 to 31 January 2027. The earlier archive entry stated 15 January 2027; that date was incorrect. The consultation remains open, and this correction does not imply that the proposed framework has become law.",
+      "technical": "The official MeitY-linked Innovate India portal specifies a submission window from 24 December 2026 through 31 January 2027 and accepts comments through the portal or the designated ministry email address. This correction records the authoritative deadline while preserving the earlier historical entry unchanged, in accordance with the archive’s append-only policy.",
+      "visual": [
+        "Earlier SENTRI brief listed 15 January 2027",
+        "Official Innovate India portal lists 31 January 2027",
+        "Consultation remains open; proposals are not enacted law"
+      ],
+      "refs": [
+        {
+          "label": "MeitY / Innovate India — Consultation Paper on AI: official submission timeline (checked 29 Dec 2026)",
+          "url": "https://innovateindia.mygov.in/ai-consultation/"
         }
       ]
     }
