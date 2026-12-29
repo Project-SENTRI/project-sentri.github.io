@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-28",
+  "archive_updated": "2026-12-29",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-24",
+  "archive_end": "2026-12-28",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1204,6 +1204,80 @@
         {
           "label": "arXiv — Securing Agentic AI with OS-Level Intent-Driven Capabilities (23 Dec 2026)",
           "url": "https://arxiv.org/abs/2612.38895"
+        }
+      ]
+    },
+    {
+      "id": "china-draft-ai-law-first-review-2026-12-28",
+      "type": "brief",
+      "edition": "China’s Proposed AI Law: Risk Tiers and Accountability",
+      "date": "2026-12-28",
+      "title": "China submits a draft national AI law for its first legislative review",
+      "dek": "A draft bill proposes risk-tiered AI regulation and legal liability for failures to meet safety obligations; it has not become law.",
+      "plain": "On 28 December 2026, China submitted a draft artificial intelligence law to the Standing Committee of the National People’s Congress for its first review, according to Xinhua as reported by Reuters. The draft proposes a tiered and classified regulatory system and sets out legal liability for organisations or individuals that fail to meet AI safety obligations. It also calls for fair and inclusive global AI governance rules. This is an important move toward a broader national AI legal framework, but the draft is at an initial review stage. It should not be described as an enacted law or as a final statement of China’s regulatory requirements.",
+      "technical": "The available Reuters account, citing Xinhua, identifies three central features: classification or tiering of AI systems, legal liability linked to non-compliance with safety obligations, and a stated interest in international AI governance. The complete draft text and detailed implementing provisions were not available in the reporting reviewed for this entry. Consequently, the scope of covered systems, risk-classification criteria, supervisory bodies, assessment duties, sanctions and enforcement mechanisms cannot yet be independently characterised. Legislative revisions and further review remain necessary before any provisions could take effect.",
+      "visual": [
+        "Draft AI law is submitted to the NPC Standing Committee",
+        "Proposed framework classifies AI systems by category or risk",
+        "Draft assigns liability for failure to meet safety obligations",
+        "Further legislative review is required before enactment"
+      ],
+      "refs": [
+        {
+          "label": "Reuters — China submits draft AI bill to top legislature for first review (28 Dec 2026)",
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "id": "south-korea-agentic-ai-privacy-guidance-2026-12-28",
+      "type": "brief",
+      "edition": "Agentic AI and Privacy: South Korea Clarifies Operator Responsibility",
+      "date": "2026-12-28",
+      "title": "South Korea issues privacy guidance for organisations deploying AI agents",
+      "dek": "The Personal Information Protection Commission clarifies how existing privacy duties apply when agents process personal data autonomously.",
+      "plain": "On 28 December 2026, South Korea’s Personal Information Protection Commission (PIPC) published guidance on personal-data processing by agentic AI and updated its AI Privacy Risk Management Model. The guidance says that an organisation responsible for processing personal information remains accountable even when an AI agent performs the processing autonomously. It recommends limiting an agent’s access to the personal data needed for its assigned task, keeping execution records so processing can be checked, and making responsibilities clear across model, platform and tool providers. The guidance is intended to help organisations apply the existing Personal Information Protection Act to agentic services; it is not a new standalone AI statute.",
+      "technical": "The PIPC says the guidance and revised risk model draw on policy discussions, interviews with 16 domestic and international organisations developing or deploying agents, commissioned research and review of international materials. Its principles address allocation of controller and participating-provider responsibilities, data minimisation scoped to the task, lawful bases for collection, use and onward disclosure, transparency and data-subject control. Execution logs are recommended as evidence of what information an agent processed and why. The guidance explains application of existing privacy law; the legal effect of individual recommendations should be distinguished from duties already imposed by statute. The English-language account reviewed is Yonhap; the primary PIPC release is in Korean.",
+      "visual": [
+        "An organisation assigns an agent a specific task",
+        "The agent receives access only to task-relevant personal data",
+        "Execution records capture what data was processed and why",
+        "The responsible organisation remains accountable under privacy law"
+      ],
+      "refs": [
+        {
+          "label": "South Korea PIPC — Agentic AI personal-information processing guidance (28 Dec 2026, Korean official release)",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+        },
+        {
+          "label": "Yonhap — S. Korea issues guidelines specifying firms’ responsibility for protecting user data in AI services (28 Dec 2026)",
+          "url": "https://en.yna.co.kr/view/AEN20261228006200315?section=national%2Fnational"
+        }
+      ]
+    },
+    {
+      "id": "us-ai-lab-safety-declarations-lawsuit-2026-12-28",
+      "type": "brief",
+      "edition": "AI Safety Governance: Internal Evidence and Independent Oversight",
+      "date": "2026-12-28",
+      "title": "Court declarations bring new detail to US states’ push for independent AI safety oversight",
+      "dek": "Seven current and former researchers made sworn allegations about safety reviews at major AI developers; the companies dispute key claims and Reuters could not independently verify them.",
+      "plain": "On 28 December 2026, Reuters reported on sworn declarations from seven current and former AI researchers filed in support of a lawsuit by four US states seeking independent safety reviews of advanced AI systems. The declarations allege that some safety reviews were waived or narrowed and that safeguards or internal commitments were weakened to accommodate product launches. They also describe disagreements over how an earlier agent-related security incident was investigated. OpenAI and Anthropic dispute key allegations, Meta did not comment, and Reuters said it could not independently verify the researchers’ claims. The new development is the additional detail entering the legal record, not a judicial finding that the allegations are true.",
+      "technical": "The declarations were submitted in connection with a December 2026 civil action by the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico. The requested relief includes an injunction against development or release of more advanced models until an independent process establishes safety. Reuters reports allegations concerning review waivers, internal safety-policy interpretation, incident-investigation scope and release decisions. These are statements by declarants in contested litigation, not adjudicated findings. Reuters could not independently verify their accuracy; the companies disputed assertions about rushed releases and security lapses. The case therefore raises governance questions about audit independence, safety-case evidence, incident traceability, internal escalation and the evidentiary standards needed for external oversight, while leaving the underlying factual disputes unresolved.",
+      "visual": [
+        "Researchers submit sworn declarations in a multi-state civil case",
+        "Declarations allege weaknesses in review, safeguards and incident investigation",
+        "Companies dispute key allegations; independent verification remains incomplete",
+        "Courts must assess the evidence before any findings or remedies"
+      ],
+      "refs": [
+        {
+          "label": "Reuters — Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show (28 Dec 2026)",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+        },
+        {
+          "label": "Reuters — Four US states sue American, Chinese AI giants, demand independent safety oversight (16 Dec 2026)",
+          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
         }
       ]
     }
