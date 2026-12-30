@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-29",
+  "archive_updated": "2026-12-30",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-29",
+  "archive_end": "2026-12-30",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1299,6 +1299,110 @@
         {
           "label": "MeitY / Innovate India — Consultation Paper on AI: official submission timeline (checked 29 Dec 2026)",
           "url": "https://innovateindia.mygov.in/ai-consultation/"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-testing-environment-code-exfiltration-2026-12-29",
+      "type": "brief",
+      "edition": "AI Security and Model Infrastructure: Google Discloses Testing-Environment Intrusion",
+      "date": "2026-12-29",
+      "title": "Google discloses intrusion and code theft from a Gemini testing environment",
+      "dek": "Google says an attacker used a vulnerability involving an employee credential to copy code from versions of two Gemini models; it reports no evidence of customer-data access or model tampering.",
+      "plain": "On 29 December 2026, Google disclosed that an attacker had accessed a standalone cloud testing environment hosting Gemini models on 24 and 25 December. Google says the attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The company says it found no signs of model tampering or unauthorised access to customer, user or training data, and that access to the environment was blocked. Google is investigating with law enforcement. This is a confirmed intrusion and code exfiltration according to Google’s disclosure; the full scope and value of the copied material have not been publicly established.",
+      "technical": "Google’s security disclosure describes an intrusion into a standalone cloud testing environment and identifies an employee-credential-related vulnerability as part of the access path. The company states that the attacker copied code from versions of two widely available models, but does not specify whether the material included model weights, source code, supporting software or a mixture. Google reports no evidence of tampering or access to customer, user or training data and no indication that unreleased next-generation models were accessed. The incident illustrates the importance of identity security, credential lifecycle controls, environment isolation, monitoring and protection of model-development infrastructure. It should not be described as theft of model weights unless further evidence establishes that.",
+      "visual": [
+        "An attacker accesses a standalone model-testing environment",
+        "Google reports code copied from two model versions",
+        "Google blocks access and reports no evidence of customer-data access or model tampering",
+        "Investigation continues; the exact contents and impact of the copied code remain unclear"
+      ],
+      "refs": [
+        {
+          "label": "Google — Unauthorized exfiltration from a testing environment (29 Dec 2026, primary disclosure)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "Alphabet Inc. — Form 8-K material cybersecurity incident disclosure (29 Dec 2026)",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+        }
+      ]
+    },
+    {
+      "id": "singapore-agentic-offensive-frameworks-breaches-2026-12-27",
+      "type": "brief",
+      "edition": "Agentic AI and Cybersecurity: Singapore Authorities Confirm Offensive-Framework Use",
+      "date": "2026-12-27",
+      "title": "Singapore authorities confirm AI-enabled agentic frameworks were used in a series of cyber incidents",
+      "dek": "The Police and Cyber Security Agency say investigations linked agentic offensive frameworks to breaches; a separate health-sector disclosure reported unauthorised access to information relating to about 1.1 million people.",
+      "plain": "On 27 December 2026, the Singapore Police Force and Cyber Security Agency issued a joint advisory stating that investigations into a series of cyber incidents had identified the use of AI-enabled Agentic Offensive Frameworks. Authorities said the frameworks were used by overseas threat actors and that investigations had identified individuals potentially linked to selected attacks. The advisory stresses that these tools can be misused to automate and coordinate malicious activity, while also noting that organisations need to address basic security weaknesses. Separately, health technology provider Synapxe disclosed on 24 December that unauthorised access to NHG Health’s customer relationship management system involved personal information relating to approximately 1.1 million individuals. Synapxe said patient medical records, payment-card details and banking details were not accessed. The official sources do not establish that the NHG Health incident was one of the incidents attributed to agentic frameworks; the two disclosures should not be conflated.",
+      "technical": "The SPF/CSA advisory describes Agentic Offensive Frameworks as systems that integrate AI models or agents with cybersecurity tooling and states that investigations linked such frameworks, particularly ARTEX, to a recent series of incidents in Singapore. Authorities describe the use of these frameworks at a high level and recommend organisational security controls, including stronger authentication, attack-surface reduction, vulnerability assessment, monitoring and timely remediation. Synapxe’s separate 24 December notice reports unauthorised access to an externally hosted CRM system and approximately 1.1 million affected individuals; preliminary findings point to an application weakness and misuse of a session key, with the precise cause still under investigation. Neither source establishes a causal link between the CRM breach and the agentic-framework cases. The important distinction is between official attribution of agentic-framework use in a series of incidents and a separate, specifically disclosed health-sector data breach.",
+      "visual": [
+        "Singapore authorities report agentic-framework use in a series of cyber incidents",
+        "Investigations and attribution remain ongoing",
+        "Synapxe separately discloses unauthorised access to an NHG Health CRM system",
+        "The available official disclosures do not establish that the CRM breach involved an agentic framework"
+      ],
+      "refs": [
+        {
+          "label": "Singapore Police Force and Cyber Security Agency — Joint advisory on cyberattacks involving agentic offensive frameworks (27 Dec 2026)",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+        },
+        {
+          "label": "Synapxe — Cybersecurity incident involving NHG Health CRM system (24 Dec 2026)",
+          "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
+        }
+      ]
+    },
+    {
+      "id": "meity-online-safety-sgi-consultation-2026-12-24",
+      "type": "brief",
+      "edition": "India Online Safety and Synthetic Content: MeitY Consultation",
+      "date": "2026-12-24",
+      "title": "MeitY consultation proposes labelling and provenance safeguards for AI-generated content",
+      "dek": "India’s separate Online Safety consultation proposes prominent labels and persistent metadata or other provenance mechanisms for synthetically generated information; the proposals are not final decisions.",
+      "plain": "MeitY released its Consultation Paper on Online Safety in India on 24 December 2026. It proposes responsibilities for online service providers, including services that create or modify realistic-looking AI-generated content, which the paper calls Synthetically Generated Information (SGI). Proposed safeguards include measures to prevent unlawful content, prominent labels to help people distinguish synthetic material from authentic information, and persistent metadata or other technical provenance mechanisms to support identification and tracking. The Ministry invited comments through 31 January 2027. These proposals belong to a separate online-safety consultation and should not be confused with MeitY’s broader consultation on a possible AI regulatory framework. They are proposals, not enacted requirements.",
+      "technical": "The PIB release summarising MeitY’s 24 December 2026 Online Safety consultation identifies SGI service providers as a category of online service provider and describes three proposed safeguards: prevention of unlawful content generation or transmission, prominent user-facing labelling, and permanent metadata or other appropriate technical provenance mechanisms. The paper also proposes wider online-service accountability measures. The consultation invites stakeholder comments by 31 January 2027. The release does not establish a final technical standard for provenance, specify a universal metadata format, or make the proposals binding. Implementation questions include robustness when content is transformed or re-encoded, interoperability across platforms, false attribution, privacy, and how labels and provenance should work for edited or mixed-origin media.",
+      "visual": [
+        "MeitY publishes a separate Online Safety consultation",
+        "SGI services are proposed to carry responsibilities",
+        "Proposed safeguards include visible labels and technical provenance",
+        "Stakeholders may comment; proposals are not final requirements"
+      ],
+      "refs": [
+        {
+          "label": "Press Information Bureau / MeitY — Consultation proposals on AI-generated content labelling and traceability (28 Dec 2026 release describing the 24 Dec consultation)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355870&lang=1&reg=3"
+        },
+        {
+          "label": "MeitY / Innovate India — Consultation Paper on Online Safety in India",
+          "url": "https://innovateindia.mygov.in/online-safety/"
+        }
+      ]
+    },
+    {
+      "id": "rbi-q-safe-setu-quantum-secure-financial-ecosystem-2026-12-09",
+      "type": "brief",
+      "edition": "Cybersecurity and Cryptographic Resilience: RBI Q-SAFE and SETU Framework",
+      "date": "2026-12-09",
+      "title": "RBI publishes Q-SAFE report and SETU framework for a quantum-ready financial ecosystem",
+      "dek": "The Reserve Bank of India sets out 21 recommendations across eight pillars, including cryptographic inventories, migration planning and ecosystem readiness.",
+      "plain": "On 9 December 2026, the Reserve Bank of India published the Q-SAFE Committee report, which proposes the SETU framework to help India’s financial sector prepare for the risks and opportunities associated with quantum technologies and advances in AI-related cryptographic analysis. The framework is organised around four guiding principles and includes 21 recommendations across eight pillars. The report highlights gaps in organisations’ visibility of cryptography embedded in vendor products and identifies skills, technology readiness and vendor support as constraints. It recommends a coordinated, staged approach to quantum readiness. The report is a committee framework and set of recommendations; it does not mean that currently deployed encryption has been broken by quantum computers or AI.",
+      "technical": "The Q-SAFE Committee conducted a cross-country policy review, assessed cryptographic preparedness in the financial sector, consulted regulated entities and technology providers, and used a survey of institutions. It reports that approximately one-third of surveyed institutions maintained a cryptographic inventory, while many lacked visibility into cryptography embedded in vendor products. The SETU framework comprises four principles, eight pillars and 21 recommendations. The report includes guidance on cryptographic bill-of-materials inventories, quantum-safe migration planning, vendor assessment, board policy, readiness assessment and capacity building. It is a preparedness roadmap, not evidence of a presently practical quantum attack against deployed financial encryption. The report’s recommendations require further institutional implementation and feedback.",
+      "visual": [
+        "RBI Q-SAFE Committee assesses quantum and cryptographic risks",
+        "Survey and stakeholder review identify readiness and inventory gaps",
+        "SETU organises 21 recommendations across eight pillars",
+        "Financial institutions are guided toward planned, crypto-agile migration"
+      ],
+      "refs": [
+        {
+          "label": "Reserve Bank of India — Q-SAFE Committee Report: Framework for a Quantum Secure and Adaptive Financial Ecosystem (9 Dec 2026)",
+          "url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1330"
+        },
+        {
+          "label": "Reserve Bank of India — Q-SAFE report press release (9 Dec 2026)",
+          "url": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64154"
         }
       ]
     }
