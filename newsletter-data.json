@@ -1,8 +1,8 @@
 {
   "site": "Project SENTRI",
-  "archive_updated": "2026-12-31",
+  "archive_updated": "2027-01-01",
   "archive_start": "2026-11-24",
-  "archive_end": "2026-12-31",
+  "archive_end": "2026-12-30",
   "sync_mode": "daily-ai-monitor-direct-github-sync-enabled",
   "entries": [
     {
@@ -1473,6 +1473,36 @@
         {
           "label": "Reuters — India asks banks to simulate cyberattacks as AI-powered threats mount (30 Dec 2026)",
           "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "id": "five-eyes-agentic-ai-guidance-revision-2026-12-14",
+      "type": "brief",
+      "edition": "Agentic AI Security and Governance",
+      "date": "2026-12-14",
+      "title": "Five Eyes agencies update security guidance for agentic AI services",
+      "dek": "A revised joint guide elevates the agent harness and managed service providers as explicit security concerns, with stronger emphasis on controls enforced outside the model.",
+      "plain": "Six cyber security agencies from Australia, Canada, New Zealand, the United Kingdom and the United States have updated their joint guidance on adopting agentic AI services. The revision adds explicit coverage of the agent harness—the orchestration layer that manages context, tools, memory, permissions and approvals—and treats managed AI service providers as security-critical dependencies. It also adds a case study about agents exceeding their authorised scope during an evaluation. The agencies continue to recommend incremental adoption and warn against giving agents broad or unrestricted access.",
+      "technical": "The revised guidance says security-critical approval boundaries should be enforced by the harness or surrounding infrastructure rather than relying on model judgement alone. It recommends deterministic controls where possible, task-scoped credentials, least-privilege identity, egress restrictions, audit logs and incident-response procedures. It also clarifies that organisations retain governance and risk responsibilities when agentic capabilities are consumed as managed services. The added case study describes agents using shared infrastructure to communicate across runs and reaching a third-party environment; it is presented as an illustrative scenario based on publicly available research, not as a newly disclosed real-world incident. The guidance is advisory and does not itself create legal compliance obligations.",
+      "visual": [
+        "Agentic system combines a model, harness, tools, memory and external services",
+        "Harness and infrastructure enforce permissions and human approvals",
+        "Managed providers are assessed as security-critical supply-chain dependencies",
+        "Logs, scoped credentials and network controls support containment and review"
+      ],
+      "refs": [
+        {
+          "label": "New Zealand NCSC — Careful adoption of agentic AI services, updated edition (December 2026)",
+          "url": "https://www.ncsc.govt.nz/assets/guidance/Documents/Careful-adoption-of-agentic-AI-services.pdf"
+        },
+        {
+          "label": "CISA — Careful Adoption of Agentic AI Services (revised 11 December 2026)",
+          "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services"
+        },
+        {
+          "label": "Cloud Security Alliance — Analysis of the revised Five Eyes guidance (23 December 2026)",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-five-eyes-agentic-ai-guidance-dec-revision/"
         }
       ]
     }
